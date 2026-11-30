@@ -302,15 +302,75 @@ main{
     font-size: 1rem;
     font-weight: 600;
 }
-.video-card-buttons-container a span {
-    color: var(--cta-color);
-    font-size: 1.8rem;
+.video-card-buttons-container a .arrow {
     transition: 200ms ease;
 }
-.video-card-buttons-container a:hover span {
-    transform: translateX(8px);
-}
 
+#features-section{
+    width: min(70rem, 90%);
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    gap: 5rem;
+    
+}
+#highlited-features{
+    display: flex;
+    gap: 2rem;
+}
+.highlited-feature-card{
+    flex: 1 1 0;
+    display:flex;
+    flex-direction: column;
+    gap:1rem;
+    justify-content: flex-start;
+    text-align: start;
+}
+.highlited-feature-card img.highlited-feature-image{
+    flex: 1;
+    flex-shrink: 0;
+    width: 530px;
+    height: 350px;
+    border-radius: var(--important-radius);
+    margin: 0 auto;
+}
+#highlited-features a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+#featured-numbers{
+    display: flex;
+    gap: 3rem;
+}
+#numbers-wrapper{
+    display:flex;
+    flex-direction: column;
+    gap:2rem;
+    flex: 1 1 0;
+}
+.numbers-container{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.numbers{
+    display: flex;
+    flex-direction: column;
+}
+.numbers span{
+    margin-top: -1rem;
+    color: var(--cta-color);
+    font-weight: 600;
+}
+#heading{
+    flex: 1 1 0;
+}
+#heading h2{
+    text-transform: capitalize;
+    text-align: start;
+}
 /*FOOTER*/
 footer{
     background-color: var(--brand-color);
