@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="images/faviconV2.png">
     <script src="scripts/logo.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="scripts/alerts.js" defer></script>
 </head>
 <body>
     <nav>
@@ -106,12 +108,32 @@
 
         </section>
 
+        <section id="features-section">
+
+            <div id="highlited-features">
+
+                <div class="highlited-feature-card">
+                    <h3>Zero Keel.</h3>
+                    <p>No bolts. No failures. No compromise. The Zero Keel makes the hull and keel of a Kraken one engineered unit; eliminating an unnecessary point of failure.</p>
+                    <a href="#">Learn more <img src="icons/krakenArrowRight.png" class="arrow"></a>
+                    
+                </div>
+
+                <div class="highlited-feature-card">
+                    <h3>Alpha Rudder.</h3>
+                    <p>A full length reinforced skeg protects the Kraken rudder, whilst a bearing system that’s serviceable even in the water, makes it highly dependable far from civilisation.</p>
+                    <a href="#">Learn more <img src="icons/krakenArrowRight.png" class="arrow"></a>
+                </div>
+            </div>
+
+        </section>
+
     </main>
 
     <footer>
         <canvas id="canvas" width="600" height="600"></canvas>
         </canvas>
-        <form>
+        <form id="footer-form">
             <h3>Newsletter.</h3>
             <input type="text" class="footer-input" id="name" placeholder="Name" required>
             <input type="email" class="footer-input" id="email" placeholder="Email" required>
