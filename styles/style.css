@@ -310,3 +310,11 @@ main{
 .video-card-buttons-container a:hover span {
     transform: translateX(8px);
 }
+
+/*FOOTER*/
+footer{
+    background-color: var(--brand-color);
+    width: min(90%, 78.125rem);
+    height:600px;
+    border-radius:var(--important-radius);
+}
