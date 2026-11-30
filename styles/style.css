@@ -422,6 +422,10 @@ footer button{
 footer button:hover{
     background-color: var(--bg-color);
 }
+footer button:focus{
+    background-color: var(--bg-color);
+    outline: none;
+}
 footer h3{
     color:var(--bg-color);
 }
