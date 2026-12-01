@@ -581,3 +581,116 @@ footer h3{
     font-weight: 300;
     line-height: 1.5;
 }
+
+#kraken-44-header {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 4.375rem;
+    text-align: left;
+    font-family: 'Outfit', 'Poppins', sans-serif;
+}
+
+#kraken-44-header > span {
+    color: var(--bg-color);
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+#kraken-44-header h1 {
+    color: var(--bg-color);
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+#kraken-44-header p {
+    color: var(--bg-color);
+    max-width: 31rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.65;
+}
+
+#kraken-44-header #explore-kraken {
+    width: auto;
+    margin-top: 2.5rem;
+}
+
+#kraken-44-header a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--bg-color);
+    text-transform: none;
+}
+
+#kraken-44-header a:hover .arrow {
+    width: 80px;
+}
+
+#hero-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 100%;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+
+
+/*KRAKEN 50 PAGE*/
+#reviews{
+    width: min(70rem, 80%);
+    height: auto;
+    background-color: var(--bg-color);
+    border-radius: var(--important-radius);
+    display: flex;
+    justify-content: center;
+    gap:1rem;
+}
+
+#review-card{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    width: 400px;
+    overflow: hidden;
+}
+
+#gallery {
+    width: min(70rem, 80%);
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    background: transparent;
+    height: auto;
+}
+
+.gallery-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--default-radius);
+}
+
+.gallery-container img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--default-radius);
+    transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
