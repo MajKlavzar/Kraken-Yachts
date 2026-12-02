@@ -10,6 +10,7 @@
     --wrapper-color: #f7f7f7;
     --headings-color: #000000;
     --text-color: #333333;
+    --brand-color-transparent: #0000001f;
 
     --default-radius: 2rem;
     --important-radius: 4rem;
@@ -131,6 +132,32 @@ nav button{
     background-color: inherit;
     cursor:pointer;
 }
+nav .site-menu{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: min(20rem, 90vw);
+    padding: 1.25rem;
+    background-color: var(--bg-color);
+    border-radius: var(--default-radius);
+    text-align: left;
+}
+nav .site-menu.hidden{
+    display: none;
+}
+nav .site-menu a{
+    display: block;
+    padding: 0.75rem 1rem;
+    border-radius: var(--default-radius);
+    color: var(--brand-color);
+}
+nav .site-menu a:hover, nav .site-menu a.active{
+    background-color: var(--wrapper-color);
+}
 
 /*MAIN*/
 main{
@@ -158,6 +185,7 @@ main{
     justify-content: center;
     flex-wrap: wrap;
     height: 100%;
+    flex: 1 1 0;
 }
 #hero > div{
     flex: 1 1 0;
@@ -480,33 +508,55 @@ footer h3{
     color:var(--bg-color);
 }
 
-/*KRAKEN 44 PAGE*/
-#kraken44-hero{
+/*YACHT MODEL PAGES*/
+.yacht-hero{
     width: 100%;
     height: 700px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
-    background-color: #101f2d;
     border-radius: var(--important-radius);
     overflow: hidden;
     font-family: 'Outfit', 'Poppins', sans-serif;
 }
-#kraken-44-header{
+
+.yacht-hero--image{
+    width: min(90%, 90rem);
+    background-color: #101f2d;
+    padding-right: 4.375rem;
+}
+
+.yacht-hero--video{
+    width: min(90%, 90rem);
+    background-color: #0f1f2d;
+    justify-content: center;
+}
+
+.yacht-hero--video > div{
+    flex: 1 1 0;
+}
+
+.yacht-hero #hero-text-container{
+    height: auto;
     flex: 1 1 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    padding-left: 4.375rem;
+    justify-content: center;
+    padding: 0 0 0 4.375rem;
     text-align: left;
+    gap: 0;
+    font-family: 'Outfit', 'Poppins', sans-serif;
 }
-.kraken44-eyebrow{
+
+.yacht-hero #hero-text-container > span{
     color: var(--bg-color);
-    font-size: 1.875rem;
-    font-weight: 700;
-    line-height: 1;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.65;
 }
-#kraken44-hero h1{
+
+.yacht-hero h1{
     color: var(--bg-color);
     font-size: 5rem;
     font-weight: 800;
@@ -515,10 +565,12 @@ footer h3{
     text-transform: uppercase;
     white-space: nowrap;
 }
-#kraken44-hero h1 span{
+
+.yacht-hero h1 span{
     font-weight: 200;
 }
-#kraken44-hero p{
+
+.yacht-hero p{
     color: var(--bg-color);
     max-width: 31rem;
     margin-top: 1rem;
@@ -526,128 +578,72 @@ footer h3{
     font-weight: 400;
     line-height: 1.65;
 }
-#kraken44-hero span{
-    color: var(--bg-color);
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: 1.65;
-}
-#kraken44-hero #explore-kraken{
+
+.yacht-hero #explore-kraken{
     width: auto;
     margin-top: 2.5rem;
 }
-#kraken44-hero a{
+
+.yacht-hero #explore-kraken a{
     display: flex;
     align-items: center;
     gap: 10px;
     color: var(--bg-color);
     text-transform: none;
 }
-#kraken44-hero a:hover .arrow{
+
+.yacht-hero #explore-kraken a:hover .arrow{
     width: 80px;
 }
-#kraken44-hero-image{
-    flex: 1 1 0;
-    min-width: 0;
+
+.yacht-hero-image{
     height: 100%;
     object-fit: contain;
     object-position: center top;
 }
-#about-44{
+
+.yacht-hero--video #hero-media-container{
+    height: 100%;
+    flex: 1 1 0;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+
+#kraken44-overview{
     width: min(100%, 68rem);
     display: flex;
     align-items: center;
     gap: 6rem;
     font-family: 'Outfit', 'Poppins', sans-serif;
 }
-#about-44 > img{
+
+#kraken44-overview > img{
     width: 40%;
     max-width: 27rem;
     height: auto;
 }
-#about-container-44{
+
+.yacht-overview-content{
     flex: 1 1 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: start;
     gap: 1.5rem;
 }
-.about-44-column{
+
+.yacht-overview-column{
     display: flex;
     flex-direction: column;
     gap: 0.875rem;
 }
-#about-44 p{
+
+#kraken44-overview p{
     font-weight: 300;
     line-height: 1.5;
 }
 
-#kraken-44-header {
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    padding-left: 4.375rem;
-    text-align: left;
-    font-family: 'Outfit', 'Poppins', sans-serif;
-}
-
-#kraken-44-header > span {
-    color: var(--bg-color);
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: 1.65;
-}
-
-#kraken-44-header h1 {
-    color: var(--bg-color);
-    font-size: 5rem;
-    font-weight: 800;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    text-transform: uppercase;
-    white-space: nowrap;
-}
-
-#kraken-44-header p {
-    color: var(--bg-color);
-    max-width: 31rem;
-    margin-top: 1rem;
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 1.65;
-}
-
-#kraken-44-header #explore-kraken {
-    width: auto;
-    margin-top: 2.5rem;
-}
-
-#kraken-44-header a {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--bg-color);
-    text-transform: none;
-}
-
-#kraken-44-header a:hover .arrow {
-    width: 80px;
-}
-
-#hero-wrapper {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    height: 100%;
-    flex: 1 1 0;
-    min-width: 0;
-}
-
-
-
-/*KRAKEN 50 PAGE*/
+/*YACHT REVIEWS AND GALLERY*/
 #reviews{
     width: min(70rem, 80%);
     height: auto;
@@ -666,7 +662,7 @@ footer h3{
     overflow: hidden;
 }
 
-#gallery {
+.yacht-gallery {
     width: min(70rem, 80%);
     margin: 3rem auto;
     display: grid;
@@ -676,13 +672,13 @@ footer h3{
     height: auto;
 }
 
-.gallery-container {
+.yacht-gallery-item {
     width: 100%;
     overflow: hidden;
     border-radius: var(--default-radius);
 }
 
-.gallery-container img {
+.yacht-gallery-item img {
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -691,6 +687,6 @@ footer h3{
     transition: transform 0.3s ease;
 }
 
-.gallery-container img:hover {
+.yacht-gallery-item img:hover {
     transform: scale(1.05);
 }

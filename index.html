@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="images/faviconV2.png">
     <script src="scripts/logo.js" defer></script>
+    <script src="scripts/sidebar.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="scripts/alerts.js" defer></script>
 </head>
@@ -15,8 +16,14 @@
         <ul>
             <li><a href="enquire.html" class="cta-button">Enquire</a></li>
             <li><a href="index.html"><img src="images/krakenLogo.png"></a></li>
-            <li><button onclick="toggleSidebar()"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
+            <li><button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-menu"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
         </ul>
+        <div id="site-menu" class="site-menu hidden">
+            <a href="index.html" class="active">Home</a>
+            <a href="kraken44.html">Kraken 44</a>
+            <a href="kraken50.html">Kraken 50</a>
+            <a href="kraken58.html">Kraken 58</a>
+        </div>
     </nav>
 
     <main>

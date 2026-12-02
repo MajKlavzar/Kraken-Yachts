@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="images/faviconV2.png">
     <script src="scripts/logo.js" defer></script>
+    <script src="scripts/sidebar.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="scripts/alerts.js" defer></script>
 </head>
@@ -16,31 +17,37 @@
         <ul>
             <li><a href="enquire.html" class="cta-button">Enquire</a></li>
             <li><a href="index.html"><img src="images/krakenLogo.png"></a></li>
-            <li><button onclick="toggleSidebar()"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
+            <li><button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-menu"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
         </ul>
+        <div id="site-menu" class="site-menu hidden">
+            <a href="index.html">Home</a>
+            <a href="kraken44.html" class="active">Kraken 44</a>
+            <a href="kraken50.html">Kraken 50</a>
+            <a href="kraken58.html">Kraken 58</a>
+        </div>
     </nav>
 
     <main>
 
-        <section id="kraken44-hero">
-            <div id="kraken-44-header" class="kraken-hero-header">
+        <section id="kraken44-hero" class="yacht-hero yacht-hero--image">
+            <div id="hero-text-container">
                 <span>The</span>
                 <h1>Kraken 44</h1>
                 <p>Kraken Yachts is dedicated to building the safest sailing yachts in the world. Designed and engineered without compromise to cross oceans in comfort.</p>
-                <div id="explore-kraken"><a href="#about-44">Explore the 44 <img src="icons/krakenArrowDown.png" class="arrow"></a></div>
+                <div id="explore-kraken"><a href="#kraken44-overview">Explore the 44 <img src="icons/krakenArrowDown.png" class="arrow"></a></div>
             </div>
-            <img src="images/Kraken-44-Blue-Hull-Reflection.png" id="kraken44-hero-image">
+            <img src="images/Kraken-44-Blue-Hull-Reflection.png" class="yacht-hero-image">
         </section>
 
-        <section id="about-44">
+        <section id="kraken44-overview">
             <img src="images/Kraken-Artwork-Boat-Render-K44-FB-674x1024.png">
-            <div id="about-container-44">
-                <div class="about-44-column">
+            <div class="yacht-overview-content">
+                <div class="yacht-overview-column">
                     <p>The new Kraken 44 is a true Kraken through and through. Every line, every detail, every decision reflects the same uncompromising philosophy that defines the entire range.</p>
                     <p>She carries all the key, often unique characteristics that set Kraken apart from every other yacht in production today. Nothing has been diluted. Nothing has been compromised.</p>
                     <p>This is no accident. It comes from staying true to Kraken’s founding belief: to build the perfect boat, you must first define its purpose. We don’t believe in the myth of the “do-it-all” yacht, a boat that tries to be everything ends up being truly excellent at nothing.</p>
                 </div>
-                <div class="about-44-column">
+                <div class="yacht-overview-column">
                     <p>So, like the Kraken 50, 58 and 66 before her, the Kraken 44 has been designed with absolute clarity of purpose:</p>
                     <p>To carry her crew safely across oceans, short-handed, to any navigable corner of the world.</p>
                     <p>To be a true home at sea, one where safety and comfort are never traded against each other, but delivered together, in full.</p>
@@ -115,7 +122,8 @@
                     </div>
 
                 </div>
-            </section>
+            </div>
+        </section>
     </main>
 
     <footer>

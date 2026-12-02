@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="images/faviconV2.png">
     <script src="scripts/logo.js" defer></script>
+    <script src="scripts/sidebar.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="scripts/alerts.js" defer></script>
 </head>
@@ -15,51 +16,57 @@
         <ul>
             <li><a href="enquire.html" class="cta-button">Enquire</a></li>
             <li><a href="index.html"><img src="images/krakenLogo.png"></a></li>
-            <li><button onclick="toggleSidebar()"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
+            <li><button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-menu"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
         </ul>
+        <div id="site-menu" class="site-menu hidden">
+            <a href="index.html">Home</a>
+            <a href="kraken44.html">Kraken 44</a>
+            <a href="kraken50.html" class="active">Kraken 50</a>
+            <a href="kraken58.html">Kraken 58</a>
+        </div>
     </nav>
 
     <main>
         
-        <section id="hero" style="background-color: #0f1f2d;">
+        <section id="kraken50-hero" class="yacht-hero yacht-hero--video">
             <div id="hero-wrapper">
-                <div id="kraken-44-header">
+                <div id="hero-text-container">
                     <span>The</span>
                     <h1>KRAKEN 50</h1>
                     <p>Kraken Yachts is dedicated to building the safest sailing yachts in the world. Designed and engineered without compromise to cross oceans in comfort.</p>
-                <div id="explore-kraken"><a href="#gallery">Explore the 50 <img src="icons/krakenArrowDown.png" class="arrow"></a></div>
+                    <div id="explore-kraken"><a href="#kraken50-gallery">Explore the 50 <img src="icons/krakenArrowDown.png" class="arrow"></a></div>
+                </div>
             </div>
-            </div>
-            <div id="hero-logo-wrapper">
+            <div id="hero-media-container">
                 <video autoplay muted loop id="hero-video">
                     <source src="video/Kraken-Website-Test-Video.mov" type="video/mp4">
                 </video>
             </div>
         </section>
 
-        <section id="gallery">
+        <section id="kraken50-gallery" class="yacht-gallery">
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal6.jpg">
             </div>
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal5.jpg">
             </div>
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal4.jpg">
             </div>
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal3.jpg">
             </div>
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal2.jpg">
             </div>
 
-            <div class="gallery-container">
+            <div class="yacht-gallery-item">
                 <img src="images/gal1.jpg">
             </div>
         </section>
