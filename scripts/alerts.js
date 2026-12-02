@@ -1,5 +1,6 @@
 
 const footerForm = document.getElementById("footer-form");
+const enquiryForm = document.getElementById("enquire-form");
 
 footerForm.addEventListener("submit", function(event) {
     event.preventDefault();
@@ -18,3 +19,23 @@ footerForm.addEventListener("submit", function(event) {
 
     footerForm.reset();
 });
+
+if (enquiryForm) {
+    enquiryForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const firstName = document.getElementById("first-name").value.trim();
+
+        Swal.fire({
+            title: "Thank you for your enquiry!",
+            text: `Thanks, ${firstName}. Our team will be in touch soon.`,
+            icon: "success",
+            confirmButtonText: "OK",
+            confirmButtonColor: "#152532",
+            background: "#ffffff",
+            color: "#152532",
+        }).then(function() {
+            enquiryForm.reset();
+        });
+    });
+}

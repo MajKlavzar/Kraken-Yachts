@@ -709,14 +709,12 @@ footer h3{
     min-width: 0;
     text-align: left;
 }
-.form-field label,
-.model-selection legend{
+.form-field label, .model-selection legend{
     color: var(--brand-color);
     font-size: 0.875rem;
     font-weight: 500;
 }
-.form-field input,
-.form-field textarea{
+.form-field input, .form-field textarea{
     width: 100%;
     border: 0;
     border-radius: var(--important-radius);
@@ -734,8 +732,7 @@ footer h3{
     resize: vertical;
     padding: 0.5rem 1rem;
 }
-.form-field input:focus-visible,
-.form-field textarea:focus-visible{
+.form-field input:focus-visible, .form-field textarea:focus-visible{
     outline: 2px solid var(--brand-color);
     outline-offset: 2px;
 }
@@ -750,8 +747,7 @@ footer h3{
     gap: 0.75rem 1.5rem;
     margin-top: 0.75rem;
 }
-.model-options label,
-.form-checkbox{
+.model-options label, .form-checkbox{
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -759,8 +755,7 @@ footer h3{
     font-size: 0.875rem;
     font-weight: 500;
 }
-.model-options input,
-.form-checkbox input{
+.model-options input, .form-checkbox input{
     accent-color: var(--brand-color);
 }
 .form-submit{
