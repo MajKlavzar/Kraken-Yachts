@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquire | Kraken Yachts</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" type="image/x-icon" href="images/faviconV2.png">
+    <script src="scripts/logo.js" defer></script>
+    <script src="scripts/sidebar.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="scripts/alerts.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="enquire.html" class="cta-button">Enquire</a></li>
+            <li><a href="index.html"><img src="images/krakenLogo.png"></a></li>
+            <li><button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-menu"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 400 400" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style>      .cls-1 {        fill: #0f1f2d;      }      .cls-2 {        fill: #f9d53d;      }    </style></defs><rect class="cls-1" x=".51" y="0" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x=".51" y="160" width="399.49" height="80" rx="40" ry="40"></rect><rect class="cls-1" x="160.51" y="320" width="239.49" height="80" rx="40" ry="40"></rect><rect class="cls-2" x=".51" y="320" width="80" height="80" rx="40" ry="40"></rect></svg></button></li>
+        </ul>
+        <div id="site-menu" class="site-menu hidden">
+            <a href="index.html">Home</a>
+            <a href="kraken44.html" class="active">Kraken 44</a>
+            <a href="kraken50.html">Kraken 50</a>
+            <a href="kraken58.html">Kraken 58</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="form-section">
+            <h1>Enquire.</h1>
+            <p class="form-intro">Fill out our enquiry form for information on prices, delivery dates, options and upgrades. A member of our sales team will be in contact with you shortly.</p>
+            <form id="enquire-form">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="first-name">First name *</label>
+                        <input type="text" id="first-name" name="firstName" autocomplete="given-name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="last-name">Last name *</label>
+                        <input type="text" id="last-name" name="lastName" autocomplete="family-name" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="enquiry-email">Email address *</label>
+                        <input type="email" id="enquiry-email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    </div>
+                </div>
+
+                <fieldset class="model-selection">
+                    <legend>I'm interested in</legend>
+                    <div class="model-options">
+                        <label><input type="checkbox" name="models" value="44"> Kraken 44</label>
+                        <label><input type="checkbox" name="models" value="50"> Kraken 50</label>
+                        <label><input type="checkbox" name="models" value="58"> Kraken 58</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="message">Comments or questions</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <label class="form-checkbox">
+                    <input type="checkbox" name="updates">
+                    Keep me informed about Kraken Yachts news and updates
+                </label>
+
+                <button class="form-submit" type="submit">Send enquiry</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <canvas id="canvas" width="600" height="600"></canvas>
+        </canvas>
+        <form id="footer-form">
+            <h3>Newsletter.</h3>
+            <input type="text" class="footer-input" id="name" placeholder="Name" required>
+            <input type="email" class="footer-input" id="email" placeholder="Email" required>
+            <button type="submit" id="submit">Sign up.</button>
+        </form>
+    </footer>
+</body>
+</html>
